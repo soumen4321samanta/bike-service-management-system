@@ -1,0 +1,21 @@
+# API Key / Secrets — NEVER commit this
+config.py
+
+# Database (contains your test/real data — usually don't commit)
+bike.db
+
+# Generated invoices
+invoice_*.pdf
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
